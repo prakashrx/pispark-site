@@ -5,7 +5,7 @@ set -eu
 cd "$(dirname "$0")"
 rm -rf _site
 mkdir _site
-cp -R index.html site.css install.js assets CNAME _site/
+cp -R index.html site.css install.js assets _site/
 touch _site/.nojekyll
 scripts=https://raw.githubusercontent.com/prakashrx/pispark/main/install
 curl -fsSL "$scripts/install.sh" -o _site/install
