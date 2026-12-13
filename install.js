@@ -34,7 +34,13 @@ for (const box of document.querySelectorAll(".install")) {
 
   for (const button of box.querySelectorAll(".copy")) {
     button.addEventListener("click", async () => {
-      await navigator.clipboard.writeText(button.parentElement.querySelector("code").textContent);
+      const code = button.parentElement.querySelector("code");
+      try {
+        await navigator.clipboard.writeText(code.textContent);
+      } catch {
+        getSelection().selectAllChildren(code); // no clipboard here: select it for the visitor to copy
+        return;
+      }
       button.dataset.copied = "";
       button.setAttribute("aria-label", "Copied");
       setTimeout(() => {
