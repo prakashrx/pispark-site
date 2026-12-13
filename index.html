@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PiSpark: one place for the work you do with AI</title>
+  <meta name="description" content="An open-source workspace for AI agents, on your own computer or server. Talk it through, put agents to work, open a tool you made, from your desktop or your phone.">
+  <meta name="theme-color" content="#100f14">
+  <meta property="og:title" content="PiSpark: one place for the work you do with AI">
+  <meta property="og:description" content="An open-source workspace for AI agents, on your own computer or server.">
+  <meta property="og:image" content="https://pispark.dev/assets/shots/hero-desktop.png">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="install.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><img src="assets/mark.svg" alt="" width="28" height="28">PiSpark</a>
+    <nav aria-label="Main">
+      <a href="#install">Install</a>
+      <a href="https://github.com/prakashrx/pispark/tree/main/docs">Docs</a>
+      <a href="https://github.com/prakashrx/pispark">GitHub ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>One place for the work you do with AI.</h1>
+        <p class="lede">Talk it through. Put agents to work. Open a tool you made. Pick up where you left off, on either screen.</p>
+
+        <div class="install" id="install">
+          <div class="tabs" role="tablist" aria-label="Your system">
+            <button role="tab" data-os="windows" aria-selected="false" tabindex="-1">Windows</button>
+            <button role="tab" data-os="linux" aria-selected="true">Linux</button>
+          </div>
+          <div role="tabpanel" data-os="windows" hidden>
+            <div class="command">
+              <span class="prompt" aria-hidden="true">PS&gt;</span><code>irm pispark.dev/install.ps1 | iex</code>
+              <button class="copy" aria-label="Copy the command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg></button>
+            </div>
+            <p class="note">In PowerShell. Runs on your PC. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser, or with the <a href="https://github.com/prakashrx/pispark-mobile/releases/latest">Android app</a>.</p>
+          </div>
+          <div role="tabpanel" data-os="linux">
+            <div class="command">
+              <span class="prompt" aria-hidden="true">$</span><code>curl -fsSL pispark.dev/install | sh</code>
+              <button class="copy" aria-label="Copy the command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg></button>
+            </div>
+            <p class="note">On a Linux PC it opens in your browser. On a server it keeps running around the clock and pairs your phone with a QR code. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser, or with the <a href="https://github.com/prakashrx/pispark-mobile/releases/latest">Android app</a>.</p>
+          </div>
+        </div>
+      </div>
+
+      <figure class="devices">
+        <div class="monitor"><img src="assets/shots/hero-desktop.png" width="1384" height="704" alt="PiSpark on a desktop: today's sessions beside an open app"></div>
+        <div class="stand" aria-hidden="true"></div>
+        <div class="phone"><img src="assets/shots/hero-phone.png" width="400" height="740" alt="PiSpark on a phone: your apps"></div>
+      </figure>
+    </section>
+
+    <section class="feature">
+      <div class="feature-copy">
+        <p class="kicker">Sessions</p>
+        <h2>Sessions that keep working. <span>Close the tab. They carry on.</span></h2>
+        <p>Run several at once, put them on a schedule, and let one hand work to another. Come back when it suits you.</p>
+      </div>
+      <img class="window" src="assets/shots/sessions.png" width="1360" height="612" alt="A list of sessions: one running, one waiting for you, one on a schedule" loading="lazy">
+    </section>
+
+    <section class="feature flip">
+      <div class="feature-copy">
+        <p class="kicker">Agents</p>
+        <h2>Agents you build. <span>Each one set up for its job.</span></h2>
+        <p>Give an agent its instructions, skills, extensions and model. Build new agents on top of ones you already have.</p>
+      </div>
+      <img class="window" src="assets/shots/agent.png" width="1360" height="542" alt="An agent's settings beside its instructions and skills" loading="lazy">
+    </section>
+
+    <section class="feature">
+      <div class="feature-copy">
+        <p class="kicker">Extensions and apps</p>
+        <h2>Extensions bring their own screen. <span>All the way up to an app.</span></h2>
+        <p>An extension can add a panel, a chart, a control, or a whole app you open instead of typing a prompt. App Builder makes one for you.</p>
+      </div>
+      <img class="window" src="assets/shots/extension.png" width="1360" height="466" alt="A conversation with a chart panel beside it" loading="lazy">
+    </section>
+
+    <section class="feature flip">
+      <div class="feature-copy">
+        <p class="kicker">Models</p>
+        <h2>Any model you like. <span>Per session, per agent.</span></h2>
+        <p>Use an API key or sign in with a subscription you already have. Pay for the best model where it matters and a cheaper one where it doesn't.</p>
+      </div>
+      <img class="window" src="assets/shots/models.png" width="1360" height="638" alt="Choosing a model" loading="lazy">
+    </section>
+
+    <section class="feature">
+      <div class="feature-copy">
+        <p class="kicker">Phone</p>
+        <h2>Your phone does the work too. <span>Same sessions, same apps.</span></h2>
+        <p>See what needs you, answer a question, start a session or open an app. Android today.</p>
+      </div>
+      <div class="phone solo"><img src="assets/shots/phone-now.png" width="566" height="1122" alt="The phone app: what needs you, and what's at work" loading="lazy"></div>
+    </section>
+
+    <section class="promises" aria-label="Yours">
+      <div><h3>Your machine</h3><p>Runs on your computer or your own server. Sessions and settings stay in one folder.</p></div>
+      <div><h3>Your models</h3><p>Bring your keys or subscriptions. No PiSpark account.</p></div>
+      <div><h3>Open source</h3><p>MIT licensed. Read it, change it, run it.</p></div>
+      <div><h3>Built on Pi</h3><p>Pi runs the agent; its extensions work here as they are.</p></div>
+    </section>
+
+    <section class="closing">
+      <h2>One place for the work<br>you do with AI.</h2>
+      <a class="again" href="#install">Install PiSpark ↑</a>
+    </section>
+  </main>
+
+  <footer class="bottom">
+    <span>PiSpark</span>
+    <a href="https://github.com/prakashrx/pispark">GitHub</a>
+    <a href="https://github.com/prakashrx/pispark/tree/main/docs">Docs</a>
+    <span class="next">Coming next: a desktop app, and sharing agents and extensions</span>
+  </footer>
+</body>
+</html>
