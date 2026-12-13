@@ -67,16 +67,16 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
 [data-device="phone"] .on-phone { display: inline; }
 
 /* Devices: a monitor and a phone, sized with the figure */
-.devices { position: relative; margin: 0; aspect-ratio: 1.52; container-type: inline-size; isolation: isolate; }
+.devices { position: relative; margin: 0; aspect-ratio: 1.45; container-type: inline-size; isolation: isolate; }
 .devices::before { content: ""; position: absolute; inset: -20% -4%; z-index: -1; background: radial-gradient(ellipse at 46% 56%, #5a374d, #28202c 39%, transparent 68%); }
 .monitor, .phone { background: linear-gradient(125deg, #beb4b4, #28232a 21%, #44404a 73%, #a59aa0); box-shadow: 0 3cqw 5cqw #08070a99; }
 .monitor { position: absolute; left: 0; top: 5%; width: 91%; padding: 0.6cqw; border-radius: 2cqw; }
-.monitor img { border-radius: 1.5cqw; }
-.stand { position: absolute; z-index: -1; top: 77%; left: 36%; width: 15%; height: 12%; background: linear-gradient(#25232a, #524b52); clip-path: polygon(16% 0, 84% 0, 100% 100%, 0 100%); }
-.devices::after { content: ""; position: absolute; z-index: -1; top: 89%; left: 29%; width: 29%; height: 1.2%; border-radius: 100%; background: linear-gradient(#8b8089, #484149); }
+.monitor img { border-radius: 1.4cqw; }
+.stand { position: absolute; z-index: -1; top: 80%; left: 36%; width: 15%; height: 12%; background: linear-gradient(#25232a, #524b52); clip-path: polygon(16% 0, 84% 0, 100% 100%, 0 100%); }
+.devices::after { content: ""; position: absolute; z-index: -1; top: 92%; left: 29%; width: 29%; height: 1.2%; border-radius: 100%; background: linear-gradient(#8b8089, #484149); }
 .phone { padding: 0.55cqw; border-radius: 3cqw; }
 .phone img { border-radius: 2.6cqw; }
-.devices .phone { position: absolute; right: 0; bottom: 1%; width: 27%; }
+.devices .phone { position: absolute; right: 0; bottom: 0; width: 24%; }
 
 /* Features: one point, one picture, sides alternate */
 .feature { width: var(--width); margin: auto; padding: 130px 0; display: grid; grid-template-columns: 5fr 7fr; gap: 6%; align-items: center; border-top: 1px solid #ffffff12; }
