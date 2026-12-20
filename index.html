@@ -37,18 +37,20 @@
           </div>
           <div role="tabpanel" data-os="windows" hidden>
             <div class="command">
-              <span class="prompt" aria-hidden="true">PS&gt;</span><code>irm pispark.dev/install.ps1 | iex</code>
+              <code>irm https://pispark.dev/install.ps1 | iex</code>
               <button class="copy" aria-label="Copy the command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg></button>
             </div>
-            <p class="note">In PowerShell. Runs on your PC. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser, or with the <a href="https://github.com/prakashrx/pispark-mobile/releases/latest">Android app</a>.</p>
+            <p class="note">In PowerShell. Runs on your PC. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser.</p>
           </div>
           <div role="tabpanel" data-os="linux">
             <div class="command">
-              <span class="prompt" aria-hidden="true">$</span><code>curl -fsSL pispark.dev/install | sh</code>
+              <code>curl -fsSL https://pispark.dev/install | sh</code>
               <button class="copy" aria-label="Copy the command"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h9"/></svg></button>
             </div>
-            <p class="note">On a Linux PC it opens in your browser. On a server it keeps running around the clock and pairs your phone with a QR code. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser, or with the <a href="https://github.com/prakashrx/pispark-mobile/releases/latest">Android app</a>.</p>
+            <p class="note">On a Linux PC it opens in your browser. On a server it keeps running around the clock and pairs your phone with a QR code. <span class="on-phone">Run it there, not on this phone. </span>Use it from any browser.</p>
           </div>
+          <p class="note">Stable {{pispark_tag}} <span aria-hidden="true">·</span> <a href="https://github.com/prakashrx/pispark/releases/tag/{{pispark_tag}}">What's new</a></p>
+          <p class="note android-download"><a href="{{android_apk}}">Download for Android ({{android_tag}})</a><br>Connects to PiSpark on your computer or server. Android may ask you to allow the install.</p>
         </div>
       </div>
 

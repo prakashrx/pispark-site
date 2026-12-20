@@ -53,9 +53,7 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
 .tabs button[aria-selected="true"] { color: var(--text); border-color: var(--accent); }
 .tabs button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 .command { display: flex; align-items: center; gap: 10px; padding: 12px 12px 12px 18px; background: var(--field); border: 1px solid var(--line); border-radius: 12px; box-shadow: inset 0 1px 0 #ffffff0d; }
-.prompt { color: var(--muted); font: 15px var(--mono); user-select: none; }
-.command code { flex: 1; min-width: 0; overflow-x: auto; white-space: nowrap; scrollbar-width: none; font: 15px var(--mono); color: #f2eef5; }
-.command code::-webkit-scrollbar { display: none; }
+.command code { flex: 1; min-width: 0; overflow-wrap: anywhere; font: 14px/1.45 var(--mono); color: #f2eef5; }
 .copy { all: unset; cursor: pointer; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: #a59eaa; }
 .copy:hover { background: #ffffff12; color: var(--text); }
 .copy svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; }
@@ -106,7 +104,7 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
   h1 { font-size: 46px; }
   .lede { font-size: 17px; max-width: none; }
   .install { max-width: none; }
-  .command code, .prompt { font-size: 13.5px; }
+  .command code { font-size: 13.5px; }
   .devices { margin-top: 44px; }
   .feature, .feature.flip { display: block; padding: 70px 0; }
   .feature-copy { margin-bottom: 30px; }
@@ -116,3 +114,5 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
   .bottom { flex-wrap: wrap; }
   .bottom .next { margin-left: 0; width: 100%; }
 }
+
+.android-download { margin-top: 8px; }
