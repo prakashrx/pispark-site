@@ -1,0 +1,45 @@
+/* The guide: the landing page's header, footer and commands (site.css), with a list of pages beside a reading column. */
+.in-docs .top nav a[href="/docs/"] { color: var(--text); }
+.in-docs .bottom { border-top: 1px solid #ffffff12; }
+
+.docs { width: var(--width); margin: auto; display: grid; grid-template-columns: 240px minmax(0, 680px); gap: 64px; padding: 48px 0 96px; }
+.pages { position: sticky; top: 32px; align-self: start; display: grid; font-size: 15px; }
+.pages p { margin: 22px 0 6px; font: 12px var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.pages p:first-child { margin-top: 0; }
+.pages a { padding: 6px 0 6px 16px; color: var(--muted); border-left: 1px solid var(--line); }
+.pages a:hover { color: var(--text); }
+.pages a[aria-current] { color: var(--text); border-color: var(--accent); }
+
+main h1 { font-size: 52px; line-height: 1.04; letter-spacing: -0.055em; }
+main h1 + p { margin-top: 18px; font-size: 20px; color: var(--soft); }
+main h2 { margin: 64px 0 0; font-size: 26px; }
+main h3 { margin: 36px 0 0; font-size: 19px; letter-spacing: -0.02em; }
+main p, main li { color: var(--soft); line-height: 1.65; }
+main p { margin: 16px 0 0; }
+main ul, main ol { margin: 16px 0 0; padding-left: 20px; }
+main li + li { margin-top: 8px; }
+main li::marker { color: var(--muted); }
+main strong { color: var(--text); font-weight: 560; }
+main a { color: var(--text); text-decoration: underline; text-decoration-color: #ffffff40; text-underline-offset: 3px; }
+main a:hover { text-decoration-color: var(--accent); }
+main :not(pre) > code { font: 0.88em var(--mono); color: #f2eef5; background: var(--field); padding: 2px 6px; border-radius: 6px; }
+main pre { margin: 16px 0 0; padding: 14px 18px; overflow-x: auto; background: var(--field); border: 1px solid var(--line); border-radius: 12px; font: 14px/1.55 var(--mono); color: #f2eef5; }
+main .command { margin-top: 16px; }
+main img { margin: 28px 0 8px; border-radius: 12px; box-shadow: 0 24px 60px #000a, 0 0 0 1px #ffffff14; }
+main table { margin: 16px 0 0; border-collapse: collapse; font-size: 15px; }
+main th, main td { padding: 8px 16px 8px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; color: var(--soft); }
+main th { color: var(--text); font-weight: 560; }
+.edit { margin-top: 64px !important; font-size: 14px; }
+.edit a { color: var(--muted); text-decoration: none; }
+.edit a:hover { color: var(--text); }
+
+@media (max-width: 860px) {
+  .docs { display: block; padding-top: 8px; }
+  .pages { position: static; display: flex; gap: 20px; overflow-x: auto; scrollbar-width: none; margin: 0 -5vw 32px; padding: 0 5vw; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .pages p { display: none; }
+  .pages a { padding: 10px 0; border: 0; border-bottom: 1px solid transparent; margin-bottom: -1px; }
+  main h1 { font-size: 40px; }
+  main h1 + p { font-size: 18px; }
+  main h2 { margin-top: 48px; font-size: 23px; }
+  main img { margin-left: -2vw; margin-right: -2vw; max-width: calc(100% + 4vw); }
+}
