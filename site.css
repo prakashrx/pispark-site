@@ -38,6 +38,7 @@ h1, h2, h3 { margin: 0; font-weight: 640; letter-spacing: -0.045em; }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: -0.04em; }
 .top nav { margin-left: auto; display: flex; gap: 24px; font-size: 15px; color: var(--soft); }
 .top nav a:hover, .bottom a:hover { color: var(--text); }
+.out { width: 0.7em; height: 0.7em; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; }
 .bottom { gap: 24px; padding: 32px 0 52px; font-size: 14px; color: var(--muted); }
 .bottom .next { margin-left: auto; }
 

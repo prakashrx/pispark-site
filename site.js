@@ -1,4 +1,4 @@
-// The install box: tabs for Windows and Linux, opened on the visitor's own system, and a copy button.
+// The install box's tabs for Windows and Linux, opened on the visitor's own system, the copy buttons on commands, and the docs' page list.
 const agent = navigator.userAgent;
 if (/Android|iPhone|iPad/.test(agent)) document.documentElement.dataset.device = "phone";
 
@@ -31,22 +31,27 @@ for (const box of document.querySelectorAll(".install")) {
 
   const mine = /Windows/.test(agent) ? "windows" : "linux";
   select(tabs.findIndex((tab) => tab.dataset.os === mine));
-
-  for (const button of box.querySelectorAll(".copy")) {
-    button.addEventListener("click", async () => {
-      const code = button.parentElement.querySelector("code");
-      try {
-        await navigator.clipboard.writeText(code.textContent);
-      } catch {
-        getSelection().selectAllChildren(code); // no clipboard here: select it for the visitor to copy
-        return;
-      }
-      button.dataset.copied = "";
-      button.setAttribute("aria-label", "Copied");
-      setTimeout(() => {
-        delete button.dataset.copied;
-        button.setAttribute("aria-label", "Copy the command");
-      }, 1500);
-    });
-  }
 }
+
+for (const button of document.querySelectorAll(".copy")) {
+  button.addEventListener("click", async () => {
+    const code = button.parentElement.querySelector("code");
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+    } catch {
+      getSelection().selectAllChildren(code); // no clipboard here: select it for the visitor to copy
+      return;
+    }
+    button.dataset.copied = "";
+    button.setAttribute("aria-label", "Copied");
+    setTimeout(() => {
+      delete button.dataset.copied;
+      button.setAttribute("aria-label", "Copy the command");
+    }, 1500);
+  });
+}
+
+// On a phone the docs' page list is one row that scrolls sideways: bring the page being read into view.
+const current = document.querySelector('.pages [aria-current="page"]');
+const row = current?.parentElement;
+if (row && row.scrollWidth > row.clientWidth) row.scrollLeft = current.offsetLeft - (row.clientWidth - current.offsetWidth) / 2;
