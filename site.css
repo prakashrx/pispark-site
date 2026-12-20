@@ -101,12 +101,13 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
 @media (max-width: 760px) {
   .top { height: 60px; }
   .top nav { gap: 16px; }
-  .hero { display: block; min-height: 0; padding: 28px 0 40px; }
+  .hero { display: flex; flex-direction: column; min-height: 0; padding: 28px 0 40px; }
+  .hero-copy { display: contents; }
   h1 { font-size: 46px; }
   .lede { font-size: 17px; max-width: none; }
-  .install { max-width: none; }
+  .install { order: 2; max-width: none; margin-top: 40px; }
   .command code { font-size: 13.5px; }
-  .devices { margin-top: 44px; }
+  .devices { order: 1; width: 100%; margin-top: 36px; }
   .feature, .feature.flip { display: block; padding: 70px 0; }
   .feature-copy { margin-bottom: 30px; }
   .phone.solo { width: 260px; }
