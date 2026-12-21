@@ -118,3 +118,11 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
 }
 
 .android-download { margin-top: 8px; }
+
+/* What it's for: one quiet row under the hero, each a jump to its section. */
+.uses { width: var(--width); margin: 0 auto 40px; display: grid; grid-template-columns: repeat(6, 1fr); border-top: 1px solid #ffffff12; }
+.uses a { padding: 22px 20px 4px 0; color: var(--muted); text-decoration: none; font-size: 14px; line-height: 1.45; }
+.uses a b { display: block; margin-bottom: 4px; color: var(--text); font-weight: 600; font-size: 15px; }
+.uses a:hover b, .uses a:focus-visible b { color: var(--accent); }
+@media (max-width: 900px) { .uses { grid-template-columns: repeat(3, 1fr); row-gap: 8px; } }
+@media (max-width: 560px) { .uses { grid-template-columns: repeat(2, 1fr); } }

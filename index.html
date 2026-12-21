@@ -17,11 +17,12 @@
 <body>
   {{header}}
 
+
   <main>
     <section class="hero">
       <div class="hero-copy">
         <h1>One place for the work you do with AI.</h1>
-        <p class="lede">Talk it through. Put agents to work. Open a tool you made. Pick up where you left off, on either screen.</p>
+        <p class="lede">The models you already pay for, on your own computer, from any screen. Shaped to the way you work.</p>
 
         <div class="install" id="install">
           <div class="tabs" role="tablist" aria-label="Your system">
@@ -54,49 +55,67 @@
       </figure>
     </section>
 
-    <section class="feature">
-      <div class="feature-copy">
-        <p class="kicker">Sessions</p>
-        <h2>Sessions that keep working. <span>Close the tab. They carry on.</span></h2>
-        <p>Run several at once, put them on a schedule, and let one hand work to another. Come back when it suits you.</p>
-      </div>
-      <img class="window" src="assets/shots/sessions.webp" width="1515" height="960" alt="A session at work, beside the list: one waiting for you, one on a schedule" loading="lazy">
-    </section>
+    <nav class="uses" aria-label="What it's for">
+      <a href="#chat"><b>Chat</b>Every model you pay for, in one place</a>
+      <a href="#code"><b>Code</b>Edits, runs and tests your project</a>
+      <a href="#automate"><b>Automate</b>Keeps working when you leave</a>
+      <a href="#apps"><b>Apps</b>Ask for an app, use it every day</a>
+      <a href="#phone"><b>Phone</b>Pick up where you left off</a>
+      <a href="#yours"><b>Make it yours</b>Agents, skills and extensions</a>
+    </nav>
 
-    <section class="feature flip">
+    <section class="feature" id="chat">
       <div class="feature-copy">
-        <p class="kicker">Agents</p>
-        <h2>Agents you build. <span>Each one set up for its job.</span></h2>
-        <p>Give an agent its instructions, skills, extensions and model. Build new agents on top of ones you already have.</p>
-      </div>
-      <img class="window" src="assets/shots/agent.webp" width="1752" height="930" alt="An agent's skills, model and folder" loading="lazy">
-    </section>
-
-    <section class="feature">
-      <div class="feature-copy">
-        <p class="kicker">Extensions and apps</p>
-        <h2>Extensions bring their own screen. <span>All the way up to an app.</span></h2>
-        <p>An extension can add a panel, a chart, a control, or a whole app you open instead of typing a prompt. App Builder makes one for you.</p>
-      </div>
-      <img class="window" src="assets/shots/extension.webp" width="1350" height="870" alt="Habits, an app made with App Builder" loading="lazy">
-    </section>
-
-    <section class="feature flip">
-      <div class="feature-copy">
-        <p class="kicker">Models</p>
-        <h2>Any model you like. <span>Per session, per agent.</span></h2>
-        <p>Use an API key or sign in with a subscription you already have. Pay for the best model where it matters and a cheaper one where it doesn't.</p>
+        <p class="kicker">Chat</p>
+        <h2>Every model you pay for. <span>In one place.</span></h2>
+        <p>Sign in with the subscriptions you already have, or use a key, and switch models whenever you like. Your conversations stay on your computer.</p>
       </div>
       <img class="window" src="assets/shots/models.webp" width="1152" height="846" alt="Connecting a provider: 42 to choose from" loading="lazy">
     </section>
 
-    <section class="feature">
+    <section class="feature flip" id="code">
+      <div class="feature-copy">
+        <p class="kicker">Code</p>
+        <h2>It works in your project. <span>You see every change.</span></h2>
+        <p>Point it at a folder and it reads, edits, runs and tests. Each file it changes is one line, with the diff a tap away.</p>
+      </div>
+      <img class="window" src="assets/shots/code.webp" width="1800" height="805" alt="A coding session: two files changed, the diff of one open" loading="lazy">
+    </section>
+
+    <section class="feature" id="automate">
+      <div class="feature-copy">
+        <p class="kicker">Automate</p>
+        <h2>It keeps working when you leave. <span>Close the tab. Come back later.</span></h2>
+        <p>Run several at once, put them on a schedule, and let one hand work to another. It tells you when it needs you.</p>
+      </div>
+      <img class="window" src="assets/shots/sessions.webp" width="1515" height="960" alt="A session at work, beside the list: one waiting for you, one on a schedule" loading="lazy">
+    </section>
+
+    <section class="feature flip" id="apps">
+      <div class="feature-copy">
+        <p class="kicker">Apps</p>
+        <h2>Ask for an app. <span>Use it every day.</span></h2>
+        <p>Describe what you need and App Builder makes it, checks it and adds it to your apps. Want it different? Just say so.</p>
+      </div>
+      <img class="window" src="assets/shots/spending.webp" width="1460" height="800" alt="Spending, an app made with App Builder: this month against the budget, by category" loading="lazy">
+    </section>
+
+    <section class="feature" id="phone">
       <div class="feature-copy">
         <p class="kicker">Phone</p>
-        <h2>Your phone does the work too. <span>Same sessions, same apps.</span></h2>
-        <p>See what needs you, answer a question, start a session or open an app. Android today.</p>
+        <h2>Pick up where you left off. <span>On your phone.</span></h2>
+        <p>The same sessions and apps wherever you are. See what needs you, answer, start something new or open an app, in the Android app or any browser.</p>
       </div>
       <div class="phone solo"><img src="assets/shots/phone-now.webp" width="720" height="1600" alt="The phone app: what needs you, and what's at work" loading="lazy"></div>
+    </section>
+
+    <section class="feature flip" id="yours">
+      <div class="feature-copy">
+        <p class="kicker">Make it yours</p>
+        <h2>Build your own setup. <span>Down to the last screen.</span></h2>
+        <p>Give agents their own instructions, skills and models. Add extensions that bring their own panels and views, or write your own.</p>
+      </div>
+      <img class="window" src="assets/shots/agent.webp" width="1752" height="930" alt="An agent's skills, model and folder" loading="lazy">
     </section>
 
     <section class="promises" aria-label="Yours">
@@ -113,5 +132,6 @@
   </main>
 
   {{footer}}
+
 </body>
 </html>
