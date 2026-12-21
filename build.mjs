@@ -37,13 +37,14 @@ const fill = (template, values) => template.replace(/{{(\w+)}}/g, (_, name) => {
   return values[name]
 })
 const parts = {
+  head: await readFile("parts/head.html", "utf8"),
   header: await readFile("parts/header.html", "utf8"),
   footer: await readFile("parts/footer.html", "utf8"),
 }
 
 await rm(site, { recursive: true, force: true })
 await mkdir(site)
-for (const file of ["site.css", "docs.css", "site.js", "assets"]) await cp(file, join(site, file), { recursive: true })
+for (const file of ["site.css", "docs.css", "site.js", "assets", "manifest.webmanifest"]) await cp(file, join(site, file), { recursive: true })
 await writeFile(join(site, ".nojekyll"), "")
 
 await writeFile(join(site, "index.html"), fill(await readFile("index.html", "utf8"), {
@@ -52,6 +53,8 @@ await writeFile(join(site, "index.html"), fill(await readFile("index.html", "utf
   android_tag: android.tag_name,
   android_apk: apks[0].browser_download_url,
 }))
+// GitHub Pages answers any address it has no page for with this one.
+await writeFile(join(site, "404.html"), fill(await readFile("404.html", "utf8"), parts))
 await writeFile(join(site, "install"), await read("install/install.sh"))
 await writeFile(join(site, "install.ps1"), await read("install/install.ps1"))
 

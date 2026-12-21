@@ -90,6 +90,9 @@ h1 { font-size: clamp(46px, 4.8vw, 76px); line-height: 1.02; letter-spacing: -0.
 .phone.solo img { border-radius: 30px; }
 
 /* Promises and closing */
+.lost { width: var(--width); margin: auto; min-height: 60vh; padding: 120px 0 80px; }
+.lost-links { margin-top: 32px; font-size: 18px; color: var(--soft); }
+.lost-links a { color: var(--text); text-decoration: underline; text-decoration-color: #ffffff40; text-underline-offset: 4px; }
 .promises { width: var(--width); margin: auto; padding: 110px 0 70px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; border-top: 1px solid #ffffff12; }
 .promises h3 { font-size: 20px; letter-spacing: -0.02em; margin-bottom: 8px; }
 .promises p { margin: 0; font-size: 15px; color: #a9a2ae; }
